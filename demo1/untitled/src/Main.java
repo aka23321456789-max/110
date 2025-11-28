@@ -12,6 +12,8 @@ public class Main {
     }
 
 
+
+
     static void who(Dog d){//写父类，传入子类对象
 
         System.out.println("我是"+d.getName());
